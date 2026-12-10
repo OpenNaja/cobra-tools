@@ -158,7 +158,8 @@
         <field name="cap_model" type="Pointer" template="ZString"/>
         <field name="fln_model" type="Pointer" template="ZString"/>
         <field name="unkFloats" type="float" arr1="2"/>
-        <field name="unkInt2" type="uint64"/>
+        <field name="unkInt2" type="uint"/>
+        <field name="unkFloat2" type="float"/>
         <field name="unkInt3" type="uint64"  since="24" until="24" /> <!-- PZ -->
     </struct>
 

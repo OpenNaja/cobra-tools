@@ -9,6 +9,7 @@ class Pillar(MemStruct):
     fln_model: Pointer[str]
     unk_floats: Array[float]
     unk_int_2: int
+    unk_float_2: float
     unk_int_3: int
 
     def __init__(self, context: object, arg: int = 0, template: object = None, set_default: bool = True) -> None: ...
