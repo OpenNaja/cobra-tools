@@ -428,7 +428,9 @@ class Union:
                         raise AttributeError(
                             f"Default tag without or with overlapping conditionals on {params.name} {def_condition} {default_element.get('value')}")
                     
-                    def_keyword = "if" if i == 0 else "el"
+                    # The branches are written in reverse order below, so the last default is
+                    # emitted first and must open the chain with "if"; the rest use "elif".
+                    def_keyword = "if" if i == last_default else "elif"
                     def_line = f'{indent}{def_keyword}{def_condition[2:]}' # use slicing to remove "if"
                     
                     default_child_val = self.default_to_value(default_element.attrib.get("value", None), field_type, field_type_access)
